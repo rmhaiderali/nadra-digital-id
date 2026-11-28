@@ -470,70 +470,9 @@ await main(data, pin, date)
 
 ### Output
 
-```
-┌───────────────────────┐
-│ NADRA Digital ID Test │
-└───────────────────────┘
-┌──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│ Decoded Data                                                                                                         │
-├──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│ {                                                                                                                    │
-│   v: "1.0ce",                                                                                                        │
-│   hash: "<REDACTED>",                                                                                                │
-│   date: "<REDACTED>",                                                                                                │
-│   fields: [ -1 ]                                                                                                     │
-│ }                                                                                                                    │
-└──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
-┌──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│ Decrypted Data                                                                                                       │
-├──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│ {                                                                                                                    │
-│   salt: 2026-01-01T00:00:00.000Z,                                                                                    │
-│   date: 2026-01-01T00:00:00.000Z,                                                                                    │
-│   vc: {                                                                                                              │
-│     "@context": [                                                                                                    │
-│       "https://www.w3.org/2018/credentials/v1",                                                                      │
-│       "https://www.w3.org/2018/credentials/examples/v1"                                                              │
-│     ],                                                                                                               │
-│     type: [ "VerifiableCredential", "NATIONAL_ID" ],                                                                 │
-│     id: "100000000000",                                                                                              │
-│     issuer: "NADRA, Pakistan",                                                                                       │
-│     issuanceDate: "2026-01-01T00:00:00.000Z",                                                                        │
-│     expirationDate: "2036-01-01T00:00:00.000Z",                                                                      │
-│     credentialSubject: {                                                                                             │
-│       id: "did:nadra:1000000000000",                                                                                 │
-│       nameEnglish: { label: "Name", value: "<REDACTED>" },                                                           │
-│       nameUrdu: { label: "Name (Urdu)", value: "<REDACTED>" },                                                       │
-│       fatherHusbandNameEnglish: { label: "Father/Husband Name", value: "<REDACTED>" },                               │
-│       fatherHusbandName: { label: "Father/Husband Name (Urdu)", value: "<REDACTED>" },                               │
-│       gender: { label: "Gender", value: "M" },                                                                       │
-│       countryOfStay: { label: "Country", value: "Pakistan" },                                                        │
-│       cnic: { label: "Identity Number", value: "12345-1234567-1" },                                                  │
-│       dob: { label: "Date of Birth", value: "01.01.2000" },                                                          │
-│       issueDate: { label: "Issue Date", value: "01.01.2025" },                                                       │
-│       expiryDate: { label: "Expiry Date", value: "01.01.2035" },                                                     │
-│       temporaryAddress: { label: "Temporary Address", value: "<REDACTED>" },                                         │
-│       permanenetAddress: { label: "Permanent Address", value: "<REDACTED>" }                                         │
-│     },                                                                                                               │
-│     proof: {                                                                                                         │
-│       type: "RsaSignature2018",                                                                                      │
-│       created: "2026-01-01T00:00:00.000Z",                                                                           │
-│       proofPurpose: "assertionMethod",                                                                               │
-│       verificationMethod: "did:nadra:issuer#keys-1",                                                                 │
-│       jws: "<REDACTED>"                                                                                              │
-│     }                                                                                                                │
-│   }                                                                                                                  │
-│ }                                                                                                                    │
-└──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
-┌────────────────────────────────────┐
-│ Cryptographic Verification: Passed │
-└────────────────────────────────────┘
-┌────────────────────┐
-│ Normalized Address │
-├────────────────────┤
-│ <REDACTED>         │
-└────────────────────┘
-```
+<a href="https://rmhaiderali.github.io/static-files/nadra-digital-id/svgs/example-output.svg">
+  <img src="https://rmhaiderali.github.io/static-files/nadra-digital-id/svgs/example-output.svg" />
+</a>
 
 # ⚠️ Common Errors
 

@@ -1,6 +1,6 @@
-#!/bin/sh
+#!/usr/bin/env bash
 
-KEY_DIR="test-keys"
+KEY_DIR="$(realpath --relative-to=. "$(dirname "${BASH_SOURCE[0]}")/../test-keys")"
 
 println() {
 	echo -e "$1\n"
@@ -54,6 +54,8 @@ generate_key_pair() {
 }
 
 echo
+
+println "Generating test keys in directory: $KEY_DIR"
 
 generate_key_pair RSA \
 	"rsa_private_key.pem" \
